@@ -27,6 +27,10 @@ A front door, a small crew of projects, one place for each project's rules, and 
 | Crew inbox | Requests and replies are rows in a shared table (the ledger). Append-only. | Projects can't see each other. A shared table they can all read and write is the cheapest message bus. See [crew-inbox.md](crew-inbox.md). |
 | Front door | One project that triages and routes and hands you copy-paste prompts. | You open one place, it tells you which project to open next. See [../prompts/front-door-instructions.md](../prompts/front-door-instructions.md). |
 
+| Self-onboarding | One prompt per project that writes its own master file and returns its stub. | No retyping, no lost rules. See [self-onboarding.md](self-onboarding.md). |
+| Watcher | A database job that pings your phone when a request goes unanswered or a reply lands. | Reactive for you. See [watcher.md](watcher.md). |
+| No database? | Same inbox as files in the repo. | See [github-only-inbox.md](github-only-inbox.md). |
+
 ## Order of build
 
 1. Private repo for agent text. Add it as a repository in each project.
