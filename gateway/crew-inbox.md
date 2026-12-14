@@ -18,7 +18,7 @@ create table events (
 Use any database all your projects can reach through a connector. I used Supabase. A spreadsheet or Notion database also works if you rewrite the queries.
 
 ## Addresses
-Each crew project has a short lowercase address (`pepper`, `cgca`...). The front door is `front-door`. Routing is by `metadata.to`.
+Each crew project has a short lowercase address (`mail`, `money`...). The front door is `front-door`. Routing is by `metadata.to`.
 
 ## Request (any project writes)
 `metadata = {"kind":"request","to":"<crew>","from":"<sender>","priority":"normal|urgent","authority":"read|draft|write"}`. Default authority is `draft`.
