@@ -22,6 +22,7 @@ Template, not memoir. Copy the prompts, swap the placeholders in `{braces}`.
 | 6 | Fold out every project you're retiring | [prompts/fold-out.md](prompts/fold-out.md) |
 | 7 | Fold in, once per receiving project | [prompts/fold-in.md](prompts/fold-in.md) |
 | 8 | Archive the old projects, then switch off the skills whose home now has them | [runsheet-template.md](runsheet-template.md) |
+| 9 | Wire the crew together: master instructions in a repo, a shared inbox, a front door | [gateway/](gateway/README.md) |
 
 Order matters. All fold-outs first, then fold-ins, then archive. Skills whose character moves into a project get switched off only after that project has absorbed it.
 
@@ -38,4 +39,5 @@ Order matters. All fold-outs first, then fold-ins, then archive. Skills whose ch
 - [governance-vs-plumbing.md](governance-vs-plumbing.md): 21-capability checklist
 - [skill-test.md](skill-test.md): the test and an audit table
 - [runsheet-template.md](runsheet-template.md): tick list for the fold
+- [gateway/](gateway/): the gateway pattern (master instructions, crew inbox, front door)
 - [prompts/](prompts/): survey, fold-out, fold-in, stop-writes, front-door instructions
