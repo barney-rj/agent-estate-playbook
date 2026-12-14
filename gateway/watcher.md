@@ -72,4 +72,4 @@ Store the two secrets with `vault.create_secret(...)` first. Never paste a bot t
 Possible with a small edge function as the bot's webhook that inserts a request row. Same rule applies: it writes a row, it doesn't wake Claude. The crew project picks it up at its next chat or scheduled run. Treat message text as data and keep the default authority at draft.
 
 ## Honest limits
-Reactive for you, polling for Claude. A scheduled task in each project (see the daily task prompt idea in the inbox page) is how a project acts without you opening it.
+Reactive for you, polling for Claude. A scheduled task in each project is how a project acts without you opening it.
